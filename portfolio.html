@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>DS Digital Designs | Social Kit & Content Plan</title>
+
+  <style>
+    :root {
+      --bg: #f4f8ff;
+      --card: rgba(255, 255, 255, 0.92);
+      --card-solid: #ffffff;
+      --text: #102033;
+      --muted: #64748b;
+      --blue: #2563eb;
+      --blue-dark: #1e3a8a;
+      --blue-soft: #dbeafe;
+      --sky: #38bdf8;
+      --ice: #eff6ff;
+      --line: rgba(37, 99, 235, 0.16);
+      --shadow: 0 24px 70px rgba(30, 64, 175, 0.13);
+      --radius: 26px;
+      --green: #0f766e;
+      --green-soft: #ccfbf1;
+      --gold: #b7791f;
+      --gold-soft: #fef3c7;
+      --purple: #6d28d9;
+      --purple-soft: #ede9fe;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.28), transparent 35%),
+        radial-gradient(circle at top right, rgba(37, 99, 235, 0.22), transparent 35%),
+        linear-gradient(180deg, #f8fbff 0%, #eef6ff 45%, #f7fbff 100%);
+      min-height: 100vh;
+      padding: 18px;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 46px;
+      height: 46px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--blue), var(--sky));
+      box-shadow: 0 14px 30px rgba(37, 99, 235, 0.28);
+      display: grid;
+      place-items: center;
+      color: white;
+      font-weight: 900;
+      letter-spacing: -0.08em;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1rem;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-text span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 2px;
+    }
+
+    .pill {
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 999px;
+      padding: 10px 14px;
+      color: var(--blue-dark);
+      font-weight: 900;
+      font-size: 0.82rem;
+      white-space: nowrap;
+    }
+
+    .hero {
+      margin-top: 12px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 34px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      backdrop-filter: blur(18px);
+      padding: 38px;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.25rem, 6vw, 5.2rem);
+      line-height: 0.94;
+      letter-spacing: -0.08em;
+      max-width: 950px;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.75;
+      max-width: 900px;
+      margin: 24px 0 0;
+    }
+
+    strong {
+      color: var(--text);
+      font-weight: 900;
+    }
+
+    .mark {
+      background: linear-gradient(180deg, transparent 45%, rgba(56, 189, 248, 0.28) 45%);
+      color: var(--blue-dark);
+      font-weight: 900;
+      padding: 0 3px;
+      border-radius: 4px;
+    }
+
+    .section {
+      margin-top: 22px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: 0 16px 45px rgba(30, 64, 175, 0.08);
+      padding: 28px;
+      backdrop-filter: blur(16px);
+    }
+
+    .section h2 {
+      margin: 0 0 12px;
+      font-size: clamp(1.55rem, 4vw, 2.5rem);
+      letter-spacing: -0.06em;
+    }
+
+    .section p {
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 1rem;
+    }
+
+    .notice {
+      margin-top: 18px;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(56, 189, 248, 0.10));
+      border: 1px solid rgba(37, 99, 235, 0.2);
+      border-left: 6px solid var(--blue);
+      border-radius: 22px;
+      padding: 20px;
+    }
+
+    .notice small {
+      display: block;
+      color: var(--blue);
+      text-transform: uppercase;
+      font-weight: 900;
+      letter-spacing: 0.11em;
+      margin-bottom: 8px;
+    }
+
+    .notice p {
+      margin: 0;
+      color: var(--blue-dark);
+      font-weight: 800;
+      font-size: 1.02rem;
+      line-height: 1.6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .grid.two {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid.four {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 12px 28px rgba(30, 64, 175, 0.06);
+    }
+
+    .tag {
+      display: inline-flex;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      border-radius: 999px;
+      padding: 7px 10px;
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+    }
+
+    .tag.green {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+
+    .tag.gold {
+      background: var(--gold-soft);
+      color: var(--gold);
+    }
+
+    .tag.purple {
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.18rem;
+      letter-spacing: -0.04em;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .bio-box {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 18px;
+      margin-top: 14px;
+      box-shadow: 0 10px 24px rgba(30, 64, 175, 0.06);
+    }
+
+    .bio-box strong {
+      display: block;
+      color: var(--blue-dark);
+      margin-bottom: 8px;
+    }
+
+    .bio-text {
+      background: var(--ice);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+      color: var(--text);
+      line-height: 1.55;
+      font-weight: 800;
+    }
+
+    .post-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: 0 12px 30px rgba(30, 64, 175, 0.07);
+      margin-top: 16px;
+    }
+
+    .post-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .post-head h3 {
+      margin: 0;
+      font-size: 1.35rem;
+      letter-spacing: -0.05em;
+    }
+
+    .script {
+      background: var(--ice);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+      margin-top: 14px;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .script strong {
+      color: var(--blue-dark);
+    }
+
+    .mini-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .mini {
+      background: #f8fbff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 13px;
+    }
+
+    .mini strong {
+      display: block;
+      color: var(--blue-dark);
+      font-size: 0.9rem;
+      margin-bottom: 5px;
+    }
+
+    .mini span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.84rem;
+      line-height: 1.45;
+    }
+
+    .do-dont {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .panel {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 22px;
+    }
+
+    .panel.good {
+      border-color: rgba(15, 118, 110, 0.28);
+      background: linear-gradient(180deg, #ffffff, #f0fdfa);
+    }
+
+    .panel.bad {
+      border-color: rgba(185, 28, 28, 0.2);
+      background: linear-gradient(180deg, #ffffff, #fff7ed);
+    }
+
+    .panel h3 {
+      margin: 0 0 12px;
+      letter-spacing: -0.04em;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.85;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .caption-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .caption {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+      color: var(--text);
+      line-height: 1.6;
+      font-weight: 750;
+    }
+
+    .quote {
+      margin-top: 18px;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.10), rgba(56, 189, 248, 0.14));
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 22px;
+      color: var(--blue-dark);
+      font-size: 1.2rem;
+      line-height: 1.55;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+    }
+
+    .nav-wrap {
+      margin: 28px 0 42px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 56px;
+      padding: 0 24px;
+      border-radius: 18px;
+      text-decoration: none;
+      font-weight: 900;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn.back {
+      background: rgba(255, 255, 255, 0.78);
+      color: var(--blue-dark);
+      border: 1px solid var(--line);
+    }
+
+    .btn.next {
+      background: linear-gradient(135deg, var(--blue), var(--sky));
+      color: white;
+      box-shadow: 0 18px 38px rgba(37, 99, 235, 0.28);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .footer-note {
+      color: var(--muted);
+      font-size: 0.86rem;
+      text-align: center;
+      padding-bottom: 30px;
+    }
+
+    @media (max-width: 950px) {
+      body {
+        padding: 12px;
+      }
+
+      .hero {
+        padding: 26px;
+      }
+
+      .grid,
+      .grid.two,
+      .grid.four,
+      .mini-grid,
+      .do-dont {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        align-items: flex-start;
+      }
+
+      .pill {
+        display: none;
+      }
+
+      .section {
+        padding: 22px;
+      }
+
+      .post-head {
+        align-items: flex-start;
+      }
+
+      .nav-wrap {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">DS</div>
+        <div class="brand-text">
+          <strong>DS Digital Designs</strong>
+          <span>Social Kit • Content Plan • Posting Angles</span>
+        </div>
+      </div>
+
+      <div class="pill">Social Kit</div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">How we turn the work into content</div>
+
+      <h1>The content should show transformation, not just advertise services.</h1>
+
+      <p class="lead">
+        This page is the social media starting point. The goal is to turn DS Digital Designs into content that feels
+        <strong>clear, useful, local, real, and easy to understand.</strong>
+      </p>
+
+      <p class="lead">
+        The main content pattern is simple:
+        <span class="mark">show the messy version, explain what was confusing, then show the cleaner version.</span>
+        That works for websites, reports, resumes, documents, spreadsheets, and business systems.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>The main social angle</h2>
+
+      <p>
+        The strongest way to talk about DS Digital Designs is not to say, “I make websites.”
+        That is too small and too easy to scroll past.
+      </p>
+
+      <p>
+        The better angle is:
+        <strong>I help turn scattered digital pieces into something clean, organized, and professional.</strong>
+      </p>
+
+      <div class="notice">
+        <small>Main Message</small>
+        <p>
+          DS Digital Designs is about transformation: outdated → modern, messy → clean, scattered → organized,
+          confusing → easy to understand.
+        </p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Core Pattern</span>
+          <h3>Before → After</h3>
+          <p>
+            Show the old version, then show the cleaner version. This is the easiest content for people to understand fast.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag green">Core Pattern</span>
+          <h3>Problem → Fix</h3>
+          <p>
+            Point out one issue, explain why it matters, then show how the improved version solves it.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag purple">Core Pattern</span>
+          <h3>Messy → Organized</h3>
+          <p>
+            Show raw notes, scattered info, or weak layout becoming a clean page, tracker, report, or document.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>TikTok / social bio options</h2>
+
+      <p>
+        The bio needs to be simple. It should not over-explain. It should tell people what DS Digital Designs does
+        in one clean sentence.
+      </p>
+
+      <div class="bio-box">
+        <strong>Best overall bio</strong>
+        <div class="bio-text">
+          Helping small businesses look professional online | Websites + digital reports
+        </div>
+      </div>
+
+      <div class="grid two">
+        <div class="bio-box">
+          <strong>Simple + local</strong>
+          <div class="bio-text">
+            Clean websites and digital tools for local businesses
+          </div>
+        </div>
+
+        <div class="bio-box">
+          <strong>Transformation-focused</strong>
+          <div class="bio-text">
+            Turning outdated websites and messy info into clean digital systems
+          </div>
+        </div>
+
+        <div class="bio-box">
+          <strong>Short + direct</strong>
+          <div class="bio-text">
+            Websites • Digital reports • Business cleanup
+          </div>
+        </div>
+
+        <div class="bio-box">
+          <strong>More polished</strong>
+          <div class="bio-text">
+            Helping businesses organize, present, and improve their digital presence
+          </div>
+        </div>
+      </div>
+
+      <div class="quote">
+        My favorite: Helping small businesses look professional online | Websites + digital reports
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Content pillars</h2>
+
+      <p>
+        These are the main buckets we can keep coming back to. This makes posting easier because we are not inventing
+        from scratch every time.
+      </p>
+
+      <div class="grid four">
+        <div class="card">
+          <span class="tag">Pillar 1</span>
+          <h3>Website Fixes</h3>
+          <p>
+            Show small things that make websites feel more professional: spacing, contact info, service sections, layout, and mobile view.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag green">Pillar 2</span>
+          <h3>Before / After</h3>
+          <p>
+            The strongest visual content. Show what changed and explain why the new version works better.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag gold">Pillar 3</span>
+          <h3>Digital Reports</h3>
+          <p>
+            Show how rough audit notes, screenshots, or scan results can become a clean branded report.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag purple">Pillar 4</span>
+          <h3>Business Tools</h3>
+          <p>
+            Show trackers, spreadsheets, checklists, intake forms, and simple systems that help people stay organized.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Post ideas we can use immediately</h2>
+
+      <p>
+        These are starter posts. They do not require a huge finished portfolio. They only need one screenshot,
+        one idea, or one simple explanation.
+      </p>
+
+      <article class="post-card">
+        <div class="post-head">
+          <h3>1. “Your website should answer 3 questions fast”</h3>
+          <span class="tag green">Easy Educational Post</span>
+        </div>
+
+        <p>
+          This is a simple post that teaches business owners what their homepage needs to do.
+        </p>
+
+        <div class="script">
+          <strong>Post script:</strong><br>
+          Your website should answer three questions fast: who are you, what do you offer, and how do I contact you?
+          If people have to dig for that, the website is making them work too hard.
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini">
+            <strong>Visual</strong>
+            <span>Screenshot of homepage with labels.</span>
+          </div>
+          <div class="mini">
+            <strong>Caption</strong>
+            <span>Simple website tip for small businesses.</span>
+          </div>
+          <div class="mini">
+            <strong>Goal</strong>
+            <span>Show expertise without sounding salesy.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-head">
+          <h3>2. “Messy audit notes into a clean report”</h3>
+          <span class="tag">Transformation Post</span>
+        </div>
+
+        <p>
+          This is perfect for showing the digital report side of DS Digital Designs.
+        </p>
+
+        <div class="script">
+          <strong>Post script:</strong><br>
+          This is the difference between raw notes and a real digital report.
+          The goal is not just to find problems. The goal is to organize the problems so the next step is obvious.
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini">
+            <strong>Visual</strong>
+            <span>Raw notes on one side, clean report on the other.</span>
+          </div>
+          <div class="mini">
+            <strong>Caption</strong>
+            <span>Messy information deserves a better container.</span>
+          </div>
+          <div class="mini">
+            <strong>Goal</strong>
+            <span>Explain the report service visually.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-head">
+          <h3>3. “What makes a small business website feel outdated?”</h3>
+          <span class="tag gold">Website Tip</span>
+        </div>
+
+        <p>
+          This can become a recurring series because there are tons of small examples.
+        </p>
+
+        <div class="script">
+          <strong>Post script:</strong><br>
+          A website can feel outdated even if the business is good.
+          Usually it comes from unclear sections, old photos, hard-to-find contact info, too much text,
+          or a layout that does not work well on a phone.
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini">
+            <strong>Visual</strong>
+            <span>Checklist-style graphic.</span>
+          </div>
+          <div class="mini">
+            <strong>Caption</strong>
+            <span>Your business may be better than your website makes it look.</span>
+          </div>
+          <div class="mini">
+            <strong>Goal</strong>
+            <span>Create pain-point awareness.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-head">
+          <h3>4. “A website is not just colors and buttons”</h3>
+          <span class="tag purple">Brand Philosophy</span>
+        </div>
+
+        <p>
+          This is a good post for explaining the deeper thinking behind DS Digital Designs.
+        </p>
+
+        <div class="script">
+          <strong>Post script:</strong><br>
+          A website is not just colors and buttons. It is a path.
+          A visitor should know where they are, what you do, why it matters, and what to do next.
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini">
+            <strong>Visual</strong>
+            <span>Simple path diagram or homepage screenshot.</span>
+          </div>
+          <div class="mini">
+            <strong>Caption</strong>
+            <span>Good design reduces confusion.</span>
+          </div>
+          <div class="mini">
+            <strong>Goal</strong>
+            <span>Show the thinking behind the design.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-head">
+          <h3>5. “Not every business needs a huge agency”</h3>
+          <span class="tag green">Small Business Angle</span>
+        </div>
+
+        <p>
+          This one positions DS Digital Designs as approachable and realistic.
+        </p>
+
+        <div class="script">
+          <strong>Post script:</strong><br>
+          Not every small business needs a huge agency package.
+          Sometimes they just need a cleaner website, clearer wording, better structure,
+          and a first impression that matches the quality of the real business.
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini">
+            <strong>Visual</strong>
+            <span>Simple branded text post.</span>
+          </div>
+          <div class="mini">
+            <strong>Caption</strong>
+            <span>Practical digital help for small businesses.</span>
+          </div>
+          <div class="mini">
+            <strong>Goal</strong>
+            <span>Make the offer feel accessible.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-head">
+          <h3>6. “Digital receipt concept”</h3>
+          <span class="tag">Unique Service Idea</span>
+        </div>
+
+        <p>
+          This is one of the better unique angles because it feels different from regular website design.
+        </p>
+
+        <div class="script">
+          <strong>Post script:</strong><br>
+          A digital receipt is a clean summary of what was done, what changed, what was found,
+          and what the next step is. It turns completed work into something visual, organized, and easy to review.
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini">
+            <strong>Visual</strong>
+            <span>Mock digital receipt page.</span>
+          </div>
+          <div class="mini">
+            <strong>Caption</strong>
+            <span>Work should be easy to understand after it is done.</span>
+          </div>
+          <div class="mini">
+            <strong>Goal</strong>
+            <span>Create a unique DS Digital Designs offer.</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Caption templates</h2>
+
+      <p>
+        These are copy-paste style captions that can be adjusted depending on the post.
+      </p>
+
+      <div class="caption-list">
+        <div class="caption">
+          A good business can still have a weak online presence. The goal is to make the digital version match the real value.
+        </div>
+
+        <div class="caption">
+          This is what I mean by digital cleanup: take scattered information, organize it, and make it easier to trust.
+        </div>
+
+        <div class="caption">
+          Small business websites do not need to be complicated. They need to be clear, mobile-friendly, and easy to act on.
+        </div>
+
+        <div class="caption">
+          The biggest difference is usually structure. Once the information is organized, the whole page feels more professional.
+        </div>
+
+        <div class="caption">
+          Before-and-after work is powerful because it makes the value visible instead of just explaining it.
+        </div>
+
+        <div class="caption">
+          DS Digital Designs is built around a simple idea: messy digital pieces can become clean, useful systems.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What to collect for content</h2>
+
+      <p>
+        This is the practical checklist. These are the things that can become posts, examples, or proof later.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Screenshots</span>
+          <h3>Website examples</h3>
+          <p>
+            Homepage screenshots, old layouts, new layouts, service sections, contact sections, mobile views, and report pages.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag green">Before / After</span>
+          <h3>Transformation pairs</h3>
+          <p>
+            Any rough version beside a clean version: old page vs new page, notes vs report, messy text vs clean document.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag gold">Small Clips</span>
+          <h3>Process footage</h3>
+          <p>
+            Screen recordings, scrolling through a report, editing a page, reviewing a website, or showing a finished layout.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag purple">Ideas</span>
+          <h3>Simple questions</h3>
+          <p>
+            Questions like “What makes a website feel outdated?” or “What should your homepage say first?”
+          </p>
+        </div>
+      </div>
+
+      <div class="notice">
+        <small>Best Content Formula</small>
+        <p>
+          One visible problem + one simple explanation + one clean improvement = a usable post.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What to say vs. what to avoid</h2>
+
+      <p>
+        The tone matters. DS Digital Designs should sound useful and real, not fake-corporate or overhyped.
+      </p>
+
+      <div class="do-dont">
+        <div class="panel good">
+          <h3>Say this</h3>
+          <ul>
+            <li><strong>“Helping small businesses look more professional online.”</strong></li>
+            <li>“Turning messy information into clean digital systems.”</li>
+            <li>“A website should make the next step obvious.”</li>
+            <li>“The real business has value. The digital version should show it.”</li>
+            <li>“Practical digital help for local businesses.”</li>
+          </ul>
+        </div>
+
+        <div class="panel bad">
+          <h3>Avoid this</h3>
+          <ul>
+            <li>Do not make it sound like a huge agency.</li>
+            <li>Do not overpromise results or sales growth.</li>
+            <li>Do not make the posts too technical.</li>
+            <li>Do not lead with code, tools, or automation unless the output is simple.</li>
+            <li>Do not pretend future ideas are finished services yet.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Simple posting schedule</h2>
+
+      <p>
+        This is a simple rhythm. It keeps the content moving without making it complicated.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Monday</span>
+          <h3>Website Tip</h3>
+          <p>
+            One simple educational post about websites, homepages, contact info, layout, or mobile view.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag green">Wednesday</span>
+          <h3>Transformation Post</h3>
+          <p>
+            Before/after, messy/clean, rough notes/clean report, or outdated/modern example.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag purple">Friday</span>
+          <h3>Behind the Scenes</h3>
+          <p>
+            Show a report, page, design section, process clip, or quick explanation of what is being built.
+          </p>
+        </div>
+      </div>
+
+      <div class="quote">
+        Three posts a week is enough to start. Consistency matters more than trying to look perfect immediately.
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>The role I need help with</h2>
+
+      <p>
+        The main help I need is not someone to understand every technical part.
+        The help I need is turning the work into something that can be posted, explained, and understood quickly.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Help Area</span>
+          <h3>Spotting content</h3>
+          <p>
+            Help notice which screenshots, lines, examples, or ideas would make a good post.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag green">Help Area</span>
+          <h3>Simplifying wording</h3>
+          <p>
+            Help make captions sound natural and understandable instead of too technical or too wordy.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag purple">Help Area</span>
+          <h3>Building consistency</h3>
+          <p>
+            Help keep posts going, organize ideas, and turn the work into repeatable content.
+          </p>
+        </div>
+      </div>
+
+      <div class="notice">
+        <small>Real Need</small>
+        <p>
+          I have the ideas and the build side. The next step is packaging the work into clear content that normal people can understand.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Hashtags</h2>
+
+      <p>
+        Keep hashtags simple. Do not overdo it. Use a mix of local business, web design, and small business terms.
+      </p>
+
+      <div class="caption-list">
+        <div class="caption">
+          #SmallBusinessWebsite #WebDesign #LocalBusiness #DigitalDesign #BusinessWebsite #WebsiteAudit
+        </div>
+
+        <div class="caption">
+          #SmallBusinessTips #WebsiteTips #DigitalMarketing #BusinessTools #WebsiteRedesign #EntrepreneurLife
+        </div>
+
+        <div class="caption">
+          #DSDigitalDesigns #LocalBusinessHelp #WebsiteCleanup #DigitalReports #BusinessOrganization
+        </div>
+      </div>
+    </section>
+
+    <div class="nav-wrap">
+
+      <a class="btn next" href="index.html">Back to Start →</a>
+    </div>
+
+    <p class="footer-note">
+      DS Digital Designs • Social Kit & Content Plan • Built to turn the brand into clear, repeatable content
+    </p>
+
+  </main>
+</body>
+</html>
